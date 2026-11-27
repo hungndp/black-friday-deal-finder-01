@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Beacon — 40 real deals, checked 27 Nov 2026</title>
+<meta name="description" content="40 real Black Friday and Cyber Monday deals at Amazon, Best Buy, Walmart and Target, each checked 27 Nov 2026 with sale price, usual price, discount and store link.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">
+    <span class="beacon" aria-hidden="true">◆</span>
+    <div>
+      <h1>Black Friday Beacon</h1>
+      <p class="tagline">Real deals, checked today — no inflated "was" prices, no guesses.</p>
+    </div>
+  </div>
+  <p class="counts" id="counts">40 deals · 4 stores · 13 categories</p>
+</header>
+
+<section class="spotlight" aria-label="Best true lows">
+  <h2>True lows — the four cheapest-ever prices we found</h2>
+  <div class="spot-grid" id="spot-grid"></div>
+</section>
+
+<section class="controls" aria-label="Search and filters">
+  <label class="search">
+    <span>Search</span>
+    <input id="q" type="search" placeholder="Try “AirPods”, “LEGO”, “vacuum”…">
+  </label>
+  <label>
+    <span>Category</span>
+    <select id="cat"></select>
+  </label>
+  <label>
+    <span>Store</span>
+    <select id="store"></select>
+  </label>
+  <label>
+    <span>At least</span>
+    <select id="mindisc">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+  </label>
+  <label>
+    <span>Sort by</span>
+    <select id="sort">
+      <option value="pct">Biggest discount %</option>
+      <option value="saved">Most dollars saved</option>
+      <option value="price">Lowest price first</option>
+      <option value="az">Name A–Z</option>
+    </select>
+  </label>
+  <label class="check">
+    <input id="lows" type="checkbox">
+    <span>True lows only</span>
+  </label>
+</section>
+
+<p class="result-line" id="result-line" aria-live="polite"></p>
+<main class="grid" id="grid"></main>
+<p class="empty" id="empty" hidden>No deals match those filters — loosen one and try again.</p>
+
+<footer class="method">
+  <h2>How every deal was checked</h2>
+  <p>Each price on this page was read on <strong>27 November 2026 at 06:30 UTC</strong> in a named
+  deals source that names the store — TechRadar's Black Friday live blog, Popular Science,
+  Good Housekeeping, TechResearchOnline, DealNews, Neeshu or the Houston News Network ad
+  roundup. The sale price and the usual price come from that source; the discount is computed
+  from those two numbers, never typed in by hand. The verdict on each card is honest: a deal
+  under 20% off is labelled a routine sale, not a bargain.</p>
+  <p>Prices move fast on Black Friday. The store link is the live truth — if the price has
+  changed since 06:30 UTC, the store page wins. Nothing on this page is fetched from the
+  network: the whole finder runs from its own files.</p>
+  <p class="fineprint">Black Friday Beacon is an independent deal finder built for the make.fun
+  Black Friday bounty. Store names belong to their owners; this site copies no other site's
+  brand, text or images.</p>
+</footer>
+</body>
+</html>
